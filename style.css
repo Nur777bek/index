@@ -1,0 +1,42 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #c4bbbb; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */
+    background: #d8d8d8de; 
+}
+h1 {
+    text-align: center;
+    color: #00a7c1; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+h1:hover { 
+    animation: color-change 3s infinite; 
+}
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+ul {
+    font-size: 20px;
+}
+li:hover {
+    animation: font-size 8s infinite;
+}
+@keyframes font-size {
+    12% { font-size: 20px; }
+    25% { font-size: 23px; }
+    37% { font-size: 26px; }
+    50% { font-size: 29px; }
+    62% { font-size: 29px; }
+    75% { font-size: 26px; }
+    87% { font-size: 23px; }
+    100% { font-size: 20px; }
+}
+img {
+    top: 450px;
+    width: 500px;
+    padding-left: 150px;
+}
